@@ -1,5 +1,4 @@
-![YACReader logo](https://raw.githubusercontent.com/YACReader/yacreader/be9223e06d3f0181352da002ef2e4ab1f9d86657/YACReader.svg)
-
+![YACReader logo banner](https://github.com/c0deRae/yacreader/blob/wiki-userguide/logo-banner.png)
 
 1. [What is YACReader?](https://github.com/c0deRae/yacreader/wiki/_new#what-is-yacreader)
 2. [What is YACReader for?](https://github.com/c0deRae/yacreader/wiki/_new#what-is-yacreader-for)
